@@ -1,0 +1,17 @@
+{
+  "name": "checkzone",
+  "version": "1.0.0",
+  "description": "GeoJSON zone lookup service",
+  "main": "server1.js",
+  "scripts": {
+    "start": "node server1.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/turf": "^7.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "keywords": [],
+  "author": ""
+}
